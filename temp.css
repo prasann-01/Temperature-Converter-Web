@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background-image: url("back-img.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contenar{
+    height: 30rem;
+    width: 30rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    border: 2px solid black;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    box-shadow: 0 0 2rem black;
+}
+.contant{
+    margin: 1rem 3rem;
+    text-align: center;
+}
+
+.heading{
+    color: white;
+    margin: 2.5rem 0 4rem 2.5rem;
+}
+.degree{
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.7rem;
+}
+.contant input{
+    margin-top: 0.5rem;
+    height: 2rem;
+    width: 83.5%;
+    background-color: transparent;
+    border-radius: 6px;
+    color: white;
+    font-size: 1.2rem;
+    border: none;
+    border-bottom: 4px solid white;
+    padding-left: 0.6rem;
+    outline: none;
+}
+.contant input::placeholder{
+    color: rgba(255, 255, 255,0.6);
+}
+.change-to{
+    margin-top: 0.5rem;
+    height: 2.5rem;
+    background-color: transparent;
+    border: none;
+    border-bottom: 4px solid white;
+    border-radius: 6px;
+    color: white;
+    font-size: 1.2rem; 
+    outline: none;
+    margin-bottom: 1.5rem;
+}
+.change-to option{
+    color: black;
+}
+
+.Convert{
+    color: white;
+    font-size: 1.7rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+.change-in{
+    margin-bottom: 1rem;
+    height: 2.2rem;
+    width: 97%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 4px solid white;
+    border-radius: 6px;
+    color: white;
+    font-size: 1.2rem; 
+    outline: none;
+    padding-left: 8px;
+}
+.change-in option{
+    color: black;
+}
+
+
+.button{
+    margin-top: 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.button a{
+    padding: 10px 30px ;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255,0.7);
+    font-size: 1.2rem;
+    color: black;
+    border: 3px solid black;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+.button a:hover{
+    background-color: transparent;
+    color: white;
+    border: 3px solid white;
+}
+
+/* box 2 */
+
+.result{
+    display: flex;
+    justify-content: center;
+    height: 30rem;
+    width: 30rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    border: 2px solid black;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 0 0 2rem black;
+    text-align: center;
+}
+.result h1{
+    font-size: 3rem;
+    color: white;
+    margin-top: 6rem;
+}
+.result h2{
+    font-size: 4rem;
+    margin-top: 4rem;
+    color: rgb(0, 255, 55);
+}

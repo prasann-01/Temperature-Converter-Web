@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="temp.css">
+</head>
+<body>
+    <div class="contenar">
+         <div class="contant">
+            <div class="heading">
+                <h1>Temperature Converter</h1>
+            </div>
+            <div class="degree">Degree</div>
+            <input type="number" id="tempInput" placeholder="Enter Temperature">
+            <select name="change-to" id="From" class="change-to">
+                <option value="C">°C</option>
+                <option value="F">°F</option>
+                <option value="K">°K</option>
+            </select>
+            <div class="Convert">Convert To</div>
+            <select name="change-in" id="To" class="change-in">
+                <option value="C">Celsius °C</option>
+                <option value="F">Fahrenheit °F</option>
+                <option value="K">Kelvin °K</option>
+            </select>
+            <div class="button">
+                <a href="#" onclick="convertTemp()">Convert</a>
+            </div>
+        </div>
+    </div>
+    <section class="result">
+        <div class="result-contant">
+            <div class="result-heading">
+                <h1>Result</h1>
+            </div>
+            <div class="value">
+                <h2 id="result">0°</h2>
+            </div>
+        </div>
+    </section>
+    <script src="temp.js"></script>
+</body>
+</html>
